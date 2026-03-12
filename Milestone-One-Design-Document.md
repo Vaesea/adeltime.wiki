@@ -118,6 +118,9 @@ Floats on water and the air. Appears different in every? area.
 ### Cutscene Solids
 Allows you to make a cutscene easily. You can also add your own in the source code, but I'm not sure you can using Polymod? In fact, I'm not sure you can script anything using Polymod yet.
 
+### Coin
+Because Mario. 50 coins will give you more health.
+
 ## Tiles
 Work In Progress section
 
