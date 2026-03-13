@@ -91,6 +91,9 @@ None
 - Time Crystal (It's a big crystal that has clock hands on it. It sends Adel back / forwards in time. It's held to the Teleportation Station with big wires)
 
 ## Objects
+### Bonus Block
+Because Mario. Could appear different in every area.
+
 ### Power-Ups
 #### Crystal
 A crystal heals Adel by 1.
@@ -125,13 +128,22 @@ Because Mario. 50 coins will give you more health.
 Work In Progress section
 
 ## Music
-Work In Progress section
+The music for the present time period should be Sonic CD Japan/Europe OST-like. There should be one for every area, except for Hidden Forest, as that area has two entirely different parts (1st part is on the ground and branches, second part is on the treetops)
+
+The Antarctic Snow song should be good future-like, which means it should be calm and happy.
+
+The Icicle Bridge song should be similar to something like Bridge Zone from Sonic 1 (8-bit)
+
+The Hidden Forest song is like a remake of my song "Jungle Dance" in a Sonic CD-like style.
+
+The Deserted Land song should be similar to something like Oil Ocean Zone, but happy.
+
+The Techno Pyramid song should be similar to something like Collision Chaos Bad Future at the start, but then should be more like a US-style bad future song, which is what the future songs are gonna be like in this game. Although it should still be somewhat "japan/europe ost"-like with loops and stuff.
+
+The boss theme for the present time period should be it's own thing, maybe with some instruments using the Dexed VST to foreshadow the past time period?
 
 ## Bosses
 Currently, there's one boss every chapter / time period.
 
 ### Monsand
 Monsand is a giant hill of sand with four eyes and a mouth. It's a very basic boss that appears in Techno Pyramid. It throws 5 balls of sand then goes to the other side. You can damage it when it moves, but when standing still, it grows spikes. It has 4 health.
-
-## Scrapped Ideas
-None yet.
